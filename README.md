@@ -103,6 +103,8 @@ Tap a question. No AI was used up answering these.
 
 ## The code I actually write
 
+<img src="./assets/lines.svg" width="100%" alt="Live count of the lines of code I have written and changed in my public GitHub repos" />
+
 <img src="./assets/languages.svg" width="100%" alt="Bar chart of the languages in my public GitHub repos, updated automatically" />
 
 ## You are visitor number
