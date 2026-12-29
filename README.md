@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="MD Arafat, aspiring AI engineer and webmaster. A neural network feeds a browser window with a friendly face that types hello, world." />
+  <img src="./assets/header.svg" width="100%" alt="MD Arafat, aspiring AI engineer and webmaster. A neural network feeds a browser window with a friendly face that types hello, world." />
 </p>
 
 I'm MD Arafat, a Seneca Polytechnic graduate. I build websites, and I'm teaching myself to put useful AI inside them. For fun, I test games, websites and AI chatbots to see what makes them good and what makes them break.
 
 <p>
-  <a href="https://building-websites-for-fun.vercel.app"><b>My website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mdarafatkoyes"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/araf_dewan_"><b>Instagram</b></a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@ArafDewanVlogs"><b>YouTube</b></a>
+  <a href="https://building-websites-for-fun.vercel.app"><img src="./assets/btn-portfolio.svg" height="42" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mdarafatkoyes"><img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/araf_dewan_"><img src="./assets/btn-instagram.svg" height="42" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@ArafDewanVlogs"><img src="./assets/btn-youtube.svg" height="42" alt="YouTube" /></a>
 </p>
 
-<img src="./terminal.svg" width="100%" alt="A Linux terminal. whoami: md_arafat. SELECT fun FROM me: games, websites, AI chatbots. python become_ai_engineer.py is still training." />
+<img src="./assets/terminal.svg" width="100%" alt="A Linux terminal. whoami: md_arafat. SELECT fun FROM me: games, websites, AI chatbots. python become_ai_engineer.py is still training." />
 
 ## What I build and play with
 
@@ -24,7 +24,7 @@ I'm MD Arafat, a Seneca Polytechnic graduate. I build websites, and I'm teaching
   </tr>
   <tr>
     <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" width="46" height="46" alt="Python" /><br /><sub><b>Python</b></sub></td>
-    <td align="center" width="25%"><img src="./sql.svg" width="46" height="46" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="25%"><img src="./assets/sql.svg" width="46" height="46" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
     <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/typescript/typescript-original.svg" width="46" height="46" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
     <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
   </tr>
@@ -45,7 +45,7 @@ I'm MD Arafat, a Seneca Polytechnic graduate. I build websites, and I'm teaching
 ## The same skills, as a game that plays itself
 
 <p align="center">
-  <img src="./game.svg" width="100%" alt="A brick game where every brick is a skill, from Python and SQL to Claude, ChatGPT and Three.js." />
+  <img src="./assets/game.svg" width="100%" alt="A brick game where every brick is a skill, from Python and SQL to Claude, ChatGPT and Three.js." />
 </p>
 
 ## Chat with my README
@@ -53,7 +53,7 @@ I'm MD Arafat, a Seneca Polytechnic graduate. I build websites, and I'm teaching
 Tap a question. No AI was used up answering these.
 
 <details>
-<summary><b>🤖 What are you learning right now?</b></summary>
+<summary><b>What are you learning right now?</b></summary>
 <br />
 
 > Python, AI integration and automation. My goal is to become an AI engineer who can also build the whole website around the AI.
@@ -61,7 +61,7 @@ Tap a question. No AI was used up answering these.
 </details>
 
 <details>
-<summary><b>🌐 What do you do as a webmaster?</b></summary>
+<summary><b>What do you do as a webmaster?</b></summary>
 <br />
 
 > I design pages, build them, put them online, and look after speed, search and security.
@@ -69,7 +69,7 @@ Tap a question. No AI was used up answering these.
 </details>
 
 <details>
-<summary><b>🎮 What do you do for fun?</b></summary>
+<summary><b>What do you do for fun?</b></summary>
 <br />
 
 > I test things. Games, new websites, AI chatbots. I click the button you're not supposed to click.
@@ -77,7 +77,7 @@ Tap a question. No AI was used up answering these.
 </details>
 
 <details>
-<summary><b>💬 What can I ask you about?</b></summary>
+<summary><b>What can I ask you about?</b></summary>
 <br />
 
 > Websites, AI tools, automation, or an app idea you can't stop thinking about.
@@ -85,7 +85,7 @@ Tap a question. No AI was used up answering these.
 </details>
 
 <details>
-<summary><b>🚫 Please don't open this one</b></summary>
+<summary><b>Please don't open this one</b></summary>
 <br />
 
 > You'd make a great tester. [Say hi on LinkedIn.](https://www.linkedin.com/in/mdarafatkoyes)
@@ -103,12 +103,12 @@ Tap a question. No AI was used up answering these.
 
 ## The code I actually write
 
-<img src="./languages.svg" width="100%" alt="Bar chart of the languages in my public GitHub repos, updated automatically" />
+<img src="./assets/languages.svg" width="100%" alt="Bar chart of the languages in my public GitHub repos, updated automatically" />
 
 ## You are visitor number
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arafdewann&label=Visitors&color=ff6a4d&style=for-the-badge" height="56" alt="Live visitor count" />
+  <img src="https://komarev.com/ghpvc/?username=arafdewann&label=Visitors&color=8a6a1f&style=for-the-badge" height="40" alt="Live visitor count" />
 </p>
 
 <p align="center">

@@ -1,9 +1,9 @@
-"""Draws languages.svg from the code in my public GitHub repos."""
+"""Draws assets/languages.svg from the code in my public GitHub repos."""
 import json, os, sys, urllib.request
 from datetime import datetime, timezone
 
 USER = "arafdewann"
-COLORS = ["#ffd84a", "#ff6a4d", "#7fd1ff", "#fff6e0", "#7be0a3", "#ff9fc6"]
+COLORS = ["#d6ab4b", "#f3eee4", "#bdb091", "#a08f66", "#8f897d", "#6f695d"]
 
 
 def get(url):
@@ -38,25 +38,22 @@ def draw(totals, count):
     if not whole:
         sys.exit("No code found, keeping the old picture.")
     top = sorted(totals.items(), key=lambda x: -x[1])[:6]
-    h = 100 + len(top) * 68
+    h = 104 + len(top) * 58
     today = datetime.now(timezone.utc).strftime("%d %b %Y").lstrip("0")
     label = ", ".join(f"{esc(n)} {v / whole * 100:.0f}%" for n, v in top)
     out = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 {h}" role="img" aria-labelledby="t">
 <title id="t">Languages in my public repos: {label}</title>
-<style>text{{font-family:"Avenir Next","Segoe UI","Helvetica Neue",Ubuntu,Arial,sans-serif;font-weight:700;font-size:27px;fill:#fff6e0}}
-.g{{animation:g 1.4s cubic-bezier(.2,.8,.2,1) backwards}}@keyframes g{{from{{transform:translateX(-520px)}}}}
-.e{{transform-box:fill-box;transform-origin:center;animation:e 4.6s infinite}}@keyframes e{{0%,92%,100%{{transform:scaleY(1)}}96%{{transform:scaleY(.08)}}}}
-@media (prefers-reduced-motion:reduce){{.g,.e{{animation:none}}}}</style>
-<rect width="840" height="{h}" rx="26" fill="#2438e8"/><clipPath id="c"><rect x="210" y="0" width="630" height="{h}"/></clipPath>''']
+<style>text{{font-family:"Avenir Next","Segoe UI","Helvetica Neue",Ubuntu,Arial,sans-serif;font-weight:600;font-size:26px;fill:#f3eee4}}
+.g{{transform-origin:220px 0;animation:g 1.2s cubic-bezier(.2,.8,.2,1) backwards}}@keyframes g{{from{{transform:scaleX(0)}}}}
+@media (prefers-reduced-motion:reduce){{.g{{animation:none}}}}</style>
+<rect x="1" y="1" width="838" height="{h - 2}" rx="20" fill="#121211" stroke="#3a3731" stroke-width="2"/>''']
     for i, (name, size) in enumerate(top):
-        y, w = 34 + i * 68, max(62, 500 * size / top[0][1])
-        x = 210 + w
+        y, w = 58 + i * 58, max(16, 480 * size / top[0][1])
         pct = size / whole * 100
-        shown = f"{pct:.0f}%" if pct >= 1 else "<1%"
-        eyes = "".join(f'<circle cx="{x - d:.0f}" cy="{y + 22}" r="8" fill="#0e1240"/><circle cx="{x - d + 3:.0f}" cy="{y + 19}" r="2.6" fill="#fff6e0"/>' for d in (42, 19))
-        out.append(f'''<text x="36" y="{y + 32}">{esc(name)}</text><g clip-path="url(#c)"><g class="g" style="animation-delay:{i * .12:.2f}s"><rect x="210" y="{y}" width="{w:.0f}" height="46" rx="23" fill="{COLORS[i]}"/><g class="e" style="animation-delay:{i * .7:.1f}s">{eyes}</g><text x="{x + 14:.0f}" y="{y + 32}">{esc(shown)}</text></g></g>''')
-    out.append(f'<text x="36" y="{h - 30}" style="font-size:24px;fill:#ffd84a">Counted across {count} public repos on {today}</text></svg>')
-    with open("languages.svg", "w", encoding="utf-8") as f:
+        shown = f"{pct:.0f}%" if pct >= 1 else "&lt;1%"
+        out.append(f'''<text x="42" y="{y + 9}">{esc(name)}</text><rect x="220" y="{y - 8}" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:{i * .1:.1f}s" x="220" y="{y - 8}" width="{w:.0f}" height="16" rx="8" fill="{COLORS[i]}"/><text x="798" y="{y + 9}" text-anchor="end">{shown}</text>''')
+    out.append(f'<text x="42" y="{h - 32}" style="font-size:23px;font-weight:500;fill:#a8a193">Counted across {count} public repos on {today}</text></svg>')
+    with open("assets/languages.svg", "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
 
 

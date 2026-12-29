@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 580" role="img" aria-labelledby="t">
+<title id="t">MD Arafat, aspiring AI engineer and webmaster. A neural network feeds a browser window whose page is a friendly face typing hello, world.</title>
+<style>text{font-family:"Avenir Next","Segoe UI","Helvetica Neue",Ubuntu,Arial,sans-serif;font-weight:600}
+.s{stroke-dasharray:16 400;stroke-dashoffset:16;animation:go 3.4s linear infinite}@keyframes go{to{stroke-dashoffset:-400}}
+.eye{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
+.pu{animation:lk 8s ease-in-out infinite}@keyframes lk{0%,22%{transform:translate(-13px,3px)}30%,50%{transform:translate(13px,-6px)}58%,78%{transform:translate(0,11px)}88%,100%{transform:translate(-13px,3px)}}
+.ty{animation:ty 6s steps(12) infinite}@keyframes ty{0%{transform:translateX(0)}35%,100%{transform:translateX(168px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.s{opacity:0}.ty{transform:translateX(168px)}}</style>
+<rect x="1" y="1" width="838" height="578" rx="20" fill="#121211" stroke="#3a3731" stroke-width="2"/>
+<text x="38" y="112" fill="#f3eee4" style="font-size:92px;font-weight:700;letter-spacing:-3px">MD Arafat</text>
+<text x="42" y="164" fill="#d6ab4b" style="font-size:30px;font-weight:500">Aspiring AI engineer and webmaster</text>
+<path d="M206 250C262 250 262 289 318 289" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 250C262 250 262 289 318 289" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-1.13s"/>
+<path d="M206 250C262 250 262 367 318 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 250C262 250 262 367 318 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-2.26s"/>
+<path d="M206 250C262 250 262 445 318 445" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 250C262 250 262 445 318 445" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-3.39s"/>
+<path d="M206 328C262 328 262 289 318 289" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 328C262 328 262 289 318 289" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-1.12s"/>
+<path d="M206 328C262 328 262 367 318 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 328C262 328 262 367 318 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-2.25s"/>
+<path d="M206 328C262 328 262 445 318 445" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 328C262 328 262 445 318 445" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-3.38s"/>
+<path d="M206 406C262 406 262 289 318 289" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 406C262 406 262 289 318 289" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-1.11s"/>
+<path d="M206 406C262 406 262 367 318 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 406C262 406 262 367 318 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-2.24s"/>
+<path d="M206 406C262 406 262 445 318 445" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 406C262 406 262 445 318 445" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-3.37s"/>
+<path d="M206 484C262 484 262 289 318 289" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 484C262 484 262 289 318 289" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-1.10s"/>
+<path d="M206 484C262 484 262 367 318 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 484C262 484 262 367 318 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-2.23s"/>
+<path d="M206 484C262 484 262 445 318 445" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M206 484C262 484 262 445 318 445" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-3.36s"/>
+<path d="M318 289C378 289 378 367 438 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M318 289C378 289 378 367 438 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-1.09s"/>
+<path d="M318 367C378 367 378 367 438 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M318 367C378 367 378 367 438 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-2.22s"/>
+<path d="M318 445C378 445 378 367 438 367" fill="none" stroke="#3a3731" stroke-width="2"/><path class="s" d="M318 445C378 445 378 367 438 367" fill="none" stroke="#d6ab4b" stroke-width="3" stroke-linecap="round" style="animation-delay:-3.35s"/>
+<rect x="42" y="223" width="166" height="54" rx="12" fill="#1d1c1a" stroke="#3a3731" stroke-width="2"/><text x="125" y="259" text-anchor="middle" fill="#f3eee4" style="font-size:25px">Python</text>
+<rect x="42" y="301" width="166" height="54" rx="12" fill="#1d1c1a" stroke="#3a3731" stroke-width="2"/><text x="125" y="337" text-anchor="middle" fill="#f3eee4" style="font-size:25px">JavaScript</text>
+<rect x="42" y="379" width="166" height="54" rx="12" fill="#1d1c1a" stroke="#3a3731" stroke-width="2"/><text x="125" y="415" text-anchor="middle" fill="#f3eee4" style="font-size:25px">AI tools</text>
+<rect x="42" y="457" width="166" height="54" rx="12" fill="#1d1c1a" stroke="#3a3731" stroke-width="2"/><text x="125" y="493" text-anchor="middle" fill="#f3eee4" style="font-size:25px">Curiosity</text>
+<circle cx="318" cy="289" r="13" fill="#121211" stroke="#d6ab4b" stroke-width="3"/><circle cx="318" cy="289" r="5" fill="#d6ab4b"/>
+<circle cx="318" cy="367" r="13" fill="#121211" stroke="#d6ab4b" stroke-width="3"/><circle cx="318" cy="367" r="5" fill="#d6ab4b"/>
+<circle cx="318" cy="445" r="13" fill="#121211" stroke="#d6ab4b" stroke-width="3"/><circle cx="318" cy="445" r="5" fill="#d6ab4b"/>
+<rect x="438" y="220" width="360" height="296" rx="16" fill="#1d1c1a" stroke="#3a3731" stroke-width="2"/><path d="M439 266H797" stroke="#3a3731" stroke-width="2"/>
+<circle cx="464" cy="243" r="6" fill="#3a3731"/><circle cx="484" cy="243" r="6" fill="#3a3731"/><circle cx="504" cy="243" r="6" fill="#d6ab4b"/><rect x="530" y="232" width="250" height="22" rx="11" fill="#121211"/>
+<g class="eye"><circle cx="550" cy="348" r="46" fill="#f3eee4"/><g class="pu"><circle cx="550" cy="348" r="21" fill="#121211"/><circle cx="557" cy="341" r="6" fill="#d6ab4b"/></g></g>
+<g class="eye"><circle cx="686" cy="348" r="46" fill="#f3eee4"/><g class="pu"><circle cx="686" cy="348" r="21" fill="#121211"/><circle cx="693" cy="341" r="6" fill="#d6ab4b"/></g></g>
+<rect x="508" y="424" width="220" height="58" rx="12" fill="#121211" stroke="#d6ab4b" stroke-width="2"/><text x="530" y="462" fill="#f3eee4" textLength="160" style="font-size:27px">hello, world</text>
+<clipPath id="m"><rect x="524" y="430" width="184" height="46"/></clipPath><g clip-path="url(#m)"><g class="ty"><rect x="527" y="430" width="190" height="46" fill="#121211"/><rect x="527" y="437" width="3" height="32" fill="#d6ab4b"/></g></g></svg>
