@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 452" role="img" aria-labelledby="t">
-<title id="t">Languages in my public repos: HTML 33%, C 26%, CSS 14%, JavaScript 14%, TypeScript 6%, Python 4%</title>
+<title id="t">Languages in my public repos: HTML 29%, C 23%, JavaScript 19%, CSS 14%, TypeScript 5%, EJS 5%</title>
 <style>text{font-family:"Avenir Next","Segoe UI","Helvetica Neue",Ubuntu,Arial,sans-serif;font-weight:600;font-size:26px;fill:#f3eee4}
 .g{transform-origin:220px 0;animation:g 1.2s cubic-bezier(.2,.8,.2,1) backwards}@keyframes g{from{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){.g{animation:none}}</style>
 <rect x="1" y="1" width="838" height="450" rx="20" fill="#121211" stroke="#3a3731" stroke-width="2"/>
-<text x="42" y="67">HTML</text><rect x="220" y="50" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.0s" x="220" y="50" width="480" height="16" rx="8" fill="#d6ab4b"/><text x="798" y="67" text-anchor="end">33%</text>
-<text x="42" y="125">C</text><rect x="220" y="108" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.1s" x="220" y="108" width="376" height="16" rx="8" fill="#f3eee4"/><text x="798" y="125" text-anchor="end">26%</text>
-<text x="42" y="183">CSS</text><rect x="220" y="166" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.2s" x="220" y="166" width="201" height="16" rx="8" fill="#bdb091"/><text x="798" y="183" text-anchor="end">14%</text>
-<text x="42" y="241">JavaScript</text><rect x="220" y="224" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.3s" x="220" y="224" width="200" height="16" rx="8" fill="#a08f66"/><text x="798" y="241" text-anchor="end">14%</text>
-<text x="42" y="299">TypeScript</text><rect x="220" y="282" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.4s" x="220" y="282" width="81" height="16" rx="8" fill="#8f897d"/><text x="798" y="299" text-anchor="end">6%</text>
-<text x="42" y="357">Python</text><rect x="220" y="340" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.5s" x="220" y="340" width="66" height="16" rx="8" fill="#6f695d"/><text x="798" y="357" text-anchor="end">4%</text>
+<text x="42" y="67">HTML</text><rect x="220" y="50" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.0s" x="220" y="50" width="480" height="16" rx="8" fill="#d6ab4b"/><text x="798" y="67" text-anchor="end">29%</text>
+<text x="42" y="125">C</text><rect x="220" y="108" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.1s" x="220" y="108" width="389" height="16" rx="8" fill="#f3eee4"/><text x="798" y="125" text-anchor="end">23%</text>
+<text x="42" y="183">JavaScript</text><rect x="220" y="166" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.2s" x="220" y="166" width="323" height="16" rx="8" fill="#bdb091"/><text x="798" y="183" text-anchor="end">19%</text>
+<text x="42" y="241">CSS</text><rect x="220" y="224" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.3s" x="220" y="224" width="237" height="16" rx="8" fill="#a08f66"/><text x="798" y="241" text-anchor="end">14%</text>
+<text x="42" y="299">TypeScript</text><rect x="220" y="282" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.4s" x="220" y="282" width="84" height="16" rx="8" fill="#8f897d"/><text x="798" y="299" text-anchor="end">5%</text>
+<text x="42" y="357">EJS</text><rect x="220" y="340" width="480" height="16" rx="8" fill="#26241f"/><rect class="g" style="animation-delay:0.5s" x="220" y="340" width="79" height="16" rx="8" fill="#6f695d"/><text x="798" y="357" text-anchor="end">5%</text>
 <text x="42" y="420" style="font-size:23px;font-weight:500;fill:#a8a193">Counted across 24 public repos on 29 Dec 2026</text></svg>
