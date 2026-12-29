@@ -1,74 +1,117 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00F0FF&center=true&vCenter=true&width=940&lines=Hey%2C+I'm+MD+ARAFAT+KOYES!" alt="Hey, I'm MD ARAFAT KOYES!" />
+  <img src="./header.svg" width="100%" alt="MD Arafat, aspiring AI engineer and webmaster. A neural network feeds a browser window with a friendly face that types hello, world." />
 </p>
 
-<h3 align="center">MD ARAFAT KOYES | Operations & Scheduling | AI & Automation Enthusiast | Aspiring AI Engineer</h3>
+I'm MD Arafat, a Seneca Polytechnic graduate. I build websites, and I'm teaching myself to put useful AI inside them. For fun, I test games, websites and AI chatbots to see what makes them good and what makes them break.
+
+<p>
+  <a href="https://building-websites-for-fun.vercel.app"><b>My website</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mdarafatkoyes"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/araf_dewan_"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@ArafDewanVlogs"><b>YouTube</b></a>
+</p>
+
+<img src="./terminal.svg" width="100%" alt="A Linux terminal. whoami: md_arafat. SELECT fun FROM me: games, websites, AI chatbots. python become_ai_engineer.py is still training." />
+
+## What I build and play with
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" width="46" height="46" alt="Claude" /><br /><sub><b>Claude</b></sub></td>
+    <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" width="46" height="46" alt="ChatGPT" /></picture><br /><sub><b>ChatGPT</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" width="46" height="46" alt="Gemini" /><br /><sub><b>Gemini</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/perplexity-color.svg" width="46" height="46" alt="Perplexity" /><br /><sub><b>Perplexity</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" width="46" height="46" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="25%"><img src="./sql.svg" width="46" height="46" alt="SQL" /><br /><sub><b>SQL</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/typescript/typescript-original.svg" width="46" height="46" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/javascript/javascript-original.svg" width="46" height="46" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threedotjs/ffffff" /><img src="https://cdn.simpleicons.org/threedotjs/000000" width="46" height="46" alt="Three.js" /></picture><br /><sub><b>Three.js</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/html5/html5-original.svg" width="46" height="46" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/css3/css3-original.svg" width="46" height="46" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linux/linux-original.svg" width="46" height="46" alt="Linux" /><br /><sub><b>Linux</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" width="46" height="46" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/docker/docker-original.svg" width="46" height="46" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
+    <td align="center" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/aws-color.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/aws-color.png" width="46" height="46" alt="AWS" /></picture><br /><sub><b>AWS</b></sub></td>
+    <td align="center" width="25%"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azure/azure-original.svg" width="46" height="46" alt="Azure" /><br /><sub><b>Azure</b></sub></td>
+  </tr>
+</table>
+
+## The same skills, as a game that plays itself
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arafdewann&label=Profile%20views&color=0e75b6&style=flat" alt="arafdewann" />
+  <img src="./game.svg" width="100%" alt="A brick game where every brick is a skill, from Python and SQL to Claude, ChatGPT and Three.js." />
+</p>
+
+## Chat with my README
+
+Tap a question. No AI was used up answering these.
+
+<details>
+<summary><b>🤖 What are you learning right now?</b></summary>
+<br />
+
+> Python, AI integration and automation. My goal is to become an AI engineer who can also build the whole website around the AI.
+
+</details>
+
+<details>
+<summary><b>🌐 What do you do as a webmaster?</b></summary>
+<br />
+
+> I design pages, build them, put them online, and look after speed, search and security.
+
+</details>
+
+<details>
+<summary><b>🎮 What do you do for fun?</b></summary>
+<br />
+
+> I test things. Games, new websites, AI chatbots. I click the button you're not supposed to click.
+
+</details>
+
+<details>
+<summary><b>💬 What can I ask you about?</b></summary>
+<br />
+
+> Websites, AI tools, automation, or an app idea you can't stop thinking about.
+
+</details>
+
+<details>
+<summary><b>🚫 Please don't open this one</b></summary>
+<br />
+
+> You'd make a great tester. [Say hi on LinkedIn.](https://www.linkedin.com/in/mdarafatkoyes)
+
+</details>
+
+## Things to open
+
+| Project | What it is |
+| :-- | :-- |
+| **[Building Websites for Fun](https://github.com/arafdewann/Building-Websites-For-Fun)** | My portfolio, with a 3D gaming PC and a small browser game called Cyber City Escape. [Open it and play](https://building-websites-for-fun.vercel.app) |
+| **[AiChatBoot](https://github.com/arafdewann/AiChatBoot)** | An AI chatbot that answers with Google Gemini. Still building it |
+| **[SentiBot](https://github.com/arafdewann/SentiBot)** | A friendly chatbot planned with Next.js, Gemini and OpenAI. Early days |
+| **[Python Mini Projects](https://github.com/arafdewann/Python-Mini-Projects-Mastery)** | Small Python programs I made to practise |
+
+## The code I actually write
+
+<img src="./languages.svg" width="100%" alt="Bar chart of the languages in my public GitHub repos, updated automatically" />
+
+## You are visitor number
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=arafdewann&label=Visitors&color=ff6a4d&style=for-the-badge" height="56" alt="Live visitor count" />
 </p>
 
 <p align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHJ6aHNsdzN4aXhvd2JocWxhZTd6bG45eDdpcjB5Y3E0eHA3emg0ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="500" alt="coding gif" />
+  <i>"Technology grows, but curiosity keeps it alive."</i><br />
+  <b>MD Arafat</b>
 </p>
-
----
-
-### 👨🏻‍💻 About Me
-
-* 🎓 Seneca Polytechnic Graduate
-* 🤖 Exploring AI Engineering, AI-powered automation, and intelligent scheduling solutions
-* 🌐 Passionate about Next-Generation Web Development and building practical applications that solve real-world problems
-* ⚙️ Learning Python, AI integration, workflow automation, and modern web technologies
-* 💬 Ask me about Operations, Workforce Scheduling, IT Support, Automation, or AI-powered applications
-* 🎯 Goal: Build intelligent software solutions by combining operations expertise, AI engineering, and web development.
-
----
-
-### 🧰 Tools & Technologies I Use Regularly  
-<p align="center">
-<a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="45" height="45"/></a>
-<a href="https://azure.microsoft.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="45" height="45"/></a>
-<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/></a>
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/></a>
-<a href="https://git-scm.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"/></a>
-<a href="https://www.jenkins.io" target="_blank"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="45" height="45"/></a>
-<a href="https://www.docker.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="45" height="45"/></a>
-<a href="https://www.cisco.com" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/cisco-2.svg" alt="Cisco Networking" width="45" height="45"/></a>
-<a href="https://grafana.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="Grafana" width="45" height="45"/></a>
-<a href="https://bash.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="45" height="45"/></a>
-</p>
-
-💡 **Key Tools in Daily Use:**  
-Windows Server • Active Directory • DHCP/DNS • VLANs • Cisco Switch Configuration • Intune • Remote Desktop • VMware • AWS Console • SolarWinds NPM • Zabbix • Python scripts for automation
-
----
-
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arafdewann&show_icons=true&theme=transparent&count_private=true" alt="GitHub Stats" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=arafdewann&layout=compact&theme=transparent" alt="Top Languages" width="42%"/>
-</p>
-
----
-
-### 🧩 Featured Project  
-**Small Office Network & Helpdesk Infrastructure Deployment**  
-> A practical lab project simulating a 15-user office network. Includes VLAN segmentation, Windows Server AD setup, user provisioning, and ticket-based IT support system.  
-> Built to demonstrate IT Support, Network Administration, and System Documentation skills.  
-
-🔗 [View on GitHub →](https://github.com/arafdewann/small-office-it-infra)
-
----
-
-### 
-### 🔗 Connect with Me  
-<p align="center">
-<a href="https://www.linkedin.com/in/mdarafatkoyes" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://instagram.com/araf_dewan_" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@ArafDewanVlogs" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" /></a>
-</p>
-
----
-
-<p align="center">💡 "Technology grows, but curiosity keeps it alive." — MD Arafat Koyes</p>

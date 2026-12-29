@@ -1,0 +1,23 @@
+name: Update languages
+on:
+  push:
+    branches: [main]
+    paths: [languages.py, .github/workflows/languages.yml]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 languages.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add languages.svg
+          git diff --cached --quiet || (git commit -m "Update languages" && git pull --rebase && git push)
