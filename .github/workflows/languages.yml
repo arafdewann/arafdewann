@@ -2,22 +2,31 @@ name: Update code stats
 on:
   push:
     branches: [main]
-    paths: [languages.py, lines.py, .github/workflows/languages.yml]
+    paths: [languages.py, lines.py, changed.py, .github/workflows/languages.yml]
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: code-stats
 jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 languages.py && python3 lines.py
+      - id: check
+        run: echo "new=$(python3 changed.py)" >> "$GITHUB_OUTPUT"
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - run: |
+      - if: steps.check.outputs.new == 'yes' || github.event_name != 'schedule'
+        run: |
+          started=$(date -u +%Y-%m-%dT%H:%M:%S+00:00)
+          python3 languages.py && python3 lines.py
+          echo "$started" > assets/last-count.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/languages.svg assets/lines.svg
+          git add assets/languages.svg assets/lines.svg assets/last-count.txt
           git diff --cached --quiet || (git commit -m "Update code stats" && git pull --rebase && git push)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

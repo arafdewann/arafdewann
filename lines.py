@@ -4,19 +4,21 @@ from datetime import datetime, timezone
 
 from languages import KINDS, SKIP, USER, get
 
-NAMES = {"arafdewann", "md arafat koyes"}  # the names on my commits
+NAMES = {"arafdewann", "md arafat koyes", "md arafat"}  # the names on my commits
+MY_EMAIL = "125794297+arafdewann@users.noreply.github.com"  # GitHub puts this on edits I make on its website
 ENDINGS = set(KINDS) | {".html", ".css", ".scss", ".ejs", ".hbs"}  # web pages count here
 
 
 def my_lines(folder, seen):
     """Lines added plus lines removed in my own commits in one repo."""
     log = subprocess.run(
-        ["git", "-C", folder, "log", "HEAD", "--no-merges", "--no-renames", "--no-abbrev", "--raw", "--numstat", "-z", "--format=%x01%an%x02"],
+        ["git", "-C", folder, "log", "HEAD", "--no-merges", "--no-renames", "--no-abbrev", "--raw", "--numstat", "-z", "--format=%x01%an%x03%ae%x02"],
         check=True, capture_output=True).stdout.decode("utf-8", "replace")
     total = 0
     for commit in log.split("\x01")[1:]:
         name, _, body = commit.partition("\x02")
-        if name.strip().lower() not in NAMES:
+        name, _, email = name.partition("\x03")
+        if name.strip().lower() not in NAMES and email.strip().lower() != MY_EMAIL:
             continue
         blobs, stats = {}, {}
         parts = body.split("\0")
