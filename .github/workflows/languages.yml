@@ -16,7 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - id: check
-        run: echo "new=$(python3 changed.py)" >> "$GITHUB_OUTPUT"
+        run: |
+          new=$(python3 changed.py)
+          echo "New code since last time: $new"
+          echo "new=$new" >> "$GITHUB_OUTPUT"
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - if: steps.check.outputs.new == 'yes' || github.event_name != 'schedule'
