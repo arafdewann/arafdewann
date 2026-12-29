@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 262" role="img" aria-labelledby="t">
-<title id="t">26,105 lines of code written and changed in my public repos</title>
+<title id="t">27,745 lines of code written and changed in my public repos</title>
 <style>text{font-family:"Avenir Next","Segoe UI","Helvetica Neue",Ubuntu,Arial,sans-serif;font-weight:600;fill:#f3eee4}
 .n{font-size:104px;font-weight:700;fill:#d6ab4b}
 .r{animation:r 1.4s cubic-bezier(.2,.8,.2,1) backwards}@keyframes r{from{transform:translateY(120px)}}
@@ -8,10 +8,10 @@
 <rect x="1" y="1" width="838" height="260" rx="20" fill="#121211" stroke="#3a3731" stroke-width="2"/>
 <g clip-path="url(#c)">
 <text class="n r" style="animation-delay:0.00s" x="71" y="120" text-anchor="middle">2</text>
-<text class="n r" style="animation-delay:0.08s" x="133" y="120" text-anchor="middle">6</text>
+<text class="n r" style="animation-delay:0.08s" x="133" y="120" text-anchor="middle">7</text>
 <text class="n r" style="animation-delay:0.16s" x="179" y="120" text-anchor="middle">,</text>
-<text class="n r" style="animation-delay:0.24s" x="225" y="120" text-anchor="middle">1</text>
-<text class="n r" style="animation-delay:0.32s" x="287" y="120" text-anchor="middle">0</text>
+<text class="n r" style="animation-delay:0.24s" x="225" y="120" text-anchor="middle">7</text>
+<text class="n r" style="animation-delay:0.32s" x="287" y="120" text-anchor="middle">4</text>
 <text class="n r" style="animation-delay:0.40s" x="349" y="120" text-anchor="middle">5</text>
 </g>
 <text x="42" y="180" font-size="30">lines of code written and changed</text>
