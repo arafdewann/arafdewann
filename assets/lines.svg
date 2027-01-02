@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 262" role="img" aria-labelledby="t">
-<title id="t">27,745 lines of code written and changed in my public repos</title>
+<title id="t">27,751 lines of code written and changed in my public repos</title>
 <style>text{font-family:"Avenir Next","Segoe UI","Helvetica Neue",Ubuntu,Arial,sans-serif;font-weight:600;fill:#f3eee4}
 .n{font-size:104px;font-weight:700;fill:#d6ab4b}
 .r{animation:r 1.4s cubic-bezier(.2,.8,.2,1) backwards}@keyframes r{from{transform:translateY(120px)}}
@@ -11,8 +11,8 @@
 <text class="n r" style="animation-delay:0.08s" x="133" y="120" text-anchor="middle">7</text>
 <text class="n r" style="animation-delay:0.16s" x="179" y="120" text-anchor="middle">,</text>
 <text class="n r" style="animation-delay:0.24s" x="225" y="120" text-anchor="middle">7</text>
-<text class="n r" style="animation-delay:0.32s" x="287" y="120" text-anchor="middle">4</text>
-<text class="n r" style="animation-delay:0.40s" x="349" y="120" text-anchor="middle">5</text>
+<text class="n r" style="animation-delay:0.32s" x="287" y="120" text-anchor="middle">5</text>
+<text class="n r" style="animation-delay:0.40s" x="349" y="120" text-anchor="middle">1</text>
 </g>
 <text x="42" y="180" font-size="30">lines of code written and changed</text>
-<text x="42" y="226" style="font-size:23px;font-weight:500;fill:#a8a193">Counted from my commits in 24 public repos, 29 Dec 2026</text></svg>
+<text x="42" y="226" style="font-size:23px;font-weight:500;fill:#a8a193">Counted from my commits in 24 public repos, 2 Jan 2027</text></svg>
